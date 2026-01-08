@@ -5,6 +5,8 @@
 workloads
 1. .NET desktop development
 2. Game development w c++
+    - Windows 11 SDK
+    - Unreal Engine Installer
 3. Desktop development w c++
 
 individual components:
