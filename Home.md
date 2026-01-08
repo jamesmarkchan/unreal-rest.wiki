@@ -1,5 +1,19 @@
 # notes on creating rest interface in unreal
 
+## install vs community 2022
+
+workloads
+1. .NET desktop development
+2. Game development w c++
+3. Desktop development w c++
+
+individual components:
+1. .NET 6.0 Runtime
+2. .NET SDK
+
+critical msvc version fix
+1. MSVC v143 - VS 2022 C++ x64/x86 build tools (v14.38-17.8)
+
 ## configuration
 
 1. create new c++ project in d:\git\<proj>
